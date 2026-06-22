@@ -1,0 +1,51 @@
+ProductKey,ProductSKU,ProductName,ModelName,ProductDescription,ProductColor,ProductSize,ProductStyle,ProductCost,ProductPrice
+1,BK-R795-44-Y,"Road Bike - Yellow, 44",Road Bike Model 5,High quality road bike designed for performance and durability.,Yellow,44,M,995.64,1732.91
+2,WB-A829-Universal-M,"Water Bottle - Multi, Universal",Water Bottle Model 2,High quality water bottle designed for performance and durability.,Multi,Universal,U,3.8,5.36
+3,HL-U879-44-W,"Helmet - White, 44",Helmet Model 2,High quality helmet designed for performance and durability.,White,44,M,22.98,36.3
+4,SO-B909-Universal-S,"Socks - Silver, Universal",Socks Model 1,High quality socks designed for performance and durability.,Silver,Universal,M,7.64,12.21
+5,WB-A806-Universal-M,"Water Bottle - Multi, Universal",Water Bottle Model 1,High quality water bottle designed for performance and durability.,Multi,Universal,W,5.76,9.24
+6,BK-M585-46-B,"Mountain Bike - Black, 46",Mountain Bike Model 3,High quality mountain bike designed for performance and durability.,Black,46,W,1303.4,2028.41
+7,WB-A584-46-Y,"Water Bottle - Yellow, 46",Water Bottle Model 4,High quality water bottle designed for performance and durability.,Yellow,46,W,3.19,4.86
+8,WB-A157-46-M,"Water Bottle - Multi, 46",Water Bottle Model 1,High quality water bottle designed for performance and durability.,Multi,46,U,4.69,6.79
+9,HL-U448-42-B,"Helmet - Blue, 42",Helmet Model 1,High quality helmet designed for performance and durability.,Blue,42,U,24.22,37.12
+10,BK-M618-44-B,"Mountain Bike - Black, 44",Mountain Bike Model 5,High quality mountain bike designed for performance and durability.,Black,44,M,1197.13,1886.25
+11,BK-M948-L-W,"Mountain Bike - White, L",Mountain Bike Model 5,High quality mountain bike designed for performance and durability.,White,L,M,1492.72,2257.06
+12,BK-T372-40-B,"Touring Bike - Black, 40",Touring Bike Model 3,High quality touring bike designed for performance and durability.,Black,40,U,1667.05,2835.57
+13,TI-R514-Universal-Y,"Tire - Yellow, Universal",Tire Model 4,High quality tire designed for performance and durability.,Yellow,Universal,M,18.56,28.43
+14,HL-U539-L-S,"Helmet - Silver, L",Helmet Model 4,High quality helmet designed for performance and durability.,Silver,L,M,14.08,20.41
+15,SO-B801-44-Y,"Socks - Yellow, 44",Socks Model 2,High quality socks designed for performance and durability.,Yellow,44,W,3.17,5.02
+16,BK-T586-38-B,"Touring Bike - Blue, 38",Touring Bike Model 3,High quality touring bike designed for performance and durability.,Blue,38,U,532.65,760.26
+17,WB-A776-L-S,"Water Bottle - Silver, L",Water Bottle Model 2,High quality water bottle designed for performance and durability.,Silver,L,M,3.03,4.32
+18,BK-T845-XL-B,"Touring Bike - Black, XL",Touring Bike Model 2,High quality touring bike designed for performance and durability.,Black,XL,U,1744.54,2629.28
+19,HL-U275-40-R,"Helmet - Red, 40",Helmet Model 2,High quality helmet designed for performance and durability.,Red,40,W,27.61,44.44
+20,BK-T624-38-S,"Touring Bike - Silver, 38",Touring Bike Model 1,High quality touring bike designed for performance and durability.,Silver,38,M,678.19,965.73
+21,JE-M672-XL-B,"Jersey - Blue, XL",Jersey Model 5,High quality jersey designed for performance and durability.,Blue,XL,W,27.32,42.6
+22,WB-A362-40-S,"Water Bottle - Silver, 40",Water Bottle Model 1,High quality water bottle designed for performance and durability.,Silver,40,W,3.94,6.61
+23,BK-M410-44-R,"Mountain Bike - Red, 44",Mountain Bike Model 2,High quality mountain bike designed for performance and durability.,Red,44,M,1036.57,1773.64
+24,BK-T512-44-M,"Touring Bike - Multi, 44",Touring Bike Model 2,High quality touring bike designed for performance and durability.,Multi,44,W,1202.93,1793.46
+25,WB-A651-M-R,"Water Bottle - Red, M",Water Bottle Model 4,High quality water bottle designed for performance and durability.,Red,M,U,2.07,3.5
+26,HL-U343-42-B,"Helmet - Black, 42",Helmet Model 5,High quality helmet designed for performance and durability.,Black,42,W,33.2,56.57
+27,BK-T441-38-W,"Touring Bike - White, 38",Touring Bike Model 2,High quality touring bike designed for performance and durability.,White,38,W,1297.24,2144.68
+28,SO-B850-Universal-R,"Socks - Red, Universal",Socks Model 4,High quality socks designed for performance and durability.,Red,Universal,M,6.7,9.71
+29,TI-R468-44-M,"Tire - Multi, 44",Tire Model 5,High quality tire designed for performance and durability.,Multi,44,U,26.84,46.37
+30,HL-U269-38-B,"Helmet - Blue, 38",Helmet Model 3,High quality helmet designed for performance and durability.,Blue,38,M,29.42,41.89
+31,JE-M202-XL-S,"Jersey - Silver, XL",Jersey Model 3,High quality jersey designed for performance and durability.,Silver,XL,M,42.39,65.88
+32,SO-B588-42-B,"Socks - Black, 42",Socks Model 2,High quality socks designed for performance and durability.,Black,42,M,2.34,3.87
+33,TI-R719-44-B,"Tire - Black, 44",Tire Model 3,High quality tire designed for performance and durability.,Black,44,M,30.97,55.61
+34,WB-A840-XL-S,"Water Bottle - Silver, XL",Water Bottle Model 1,High quality water bottle designed for performance and durability.,Silver,XL,U,5.98,8.55
+35,BK-R453-Universal-W,"Road Bike - White, Universal",Road Bike Model 5,High quality road bike designed for performance and durability.,White,Universal,W,485.85,776.74
+36,TI-R974-M-B,"Tire - Blue, M",Tire Model 2,High quality tire designed for performance and durability.,Blue,M,W,35.44,58.48
+37,JE-M546-M-Y,"Jersey - Yellow, M",Jersey Model 5,High quality jersey designed for performance and durability.,Yellow,M,U,25.46,39.96
+38,BK-R972-38-M,"Road Bike - Multi, 38",Road Bike Model 1,High quality road bike designed for performance and durability.,Multi,38,M,1100.4,1659.11
+39,SO-B187-44-R,"Socks - Red, 44",Socks Model 5,High quality socks designed for performance and durability.,Red,44,U,7.15,10.46
+40,SO-B588-38-R,"Socks - Red, 38",Socks Model 5,High quality socks designed for performance and durability.,Red,38,U,3.76,6.08
+41,WB-A917-L-B,"Water Bottle - Blue, L",Water Bottle Model 2,High quality water bottle designed for performance and durability.,Blue,L,W,4.14,5.91
+42,TI-R453-XL-W,"Tire - White, XL",Tire Model 4,High quality tire designed for performance and durability.,White,XL,W,20.72,31.5
+43,SO-B987-42-B,"Socks - Black, 42",Socks Model 2,High quality socks designed for performance and durability.,Black,42,U,8.46,13.57
+44,HL-U848-Universal-M,"Helmet - Multi, Universal",Helmet Model 3,High quality helmet designed for performance and durability.,Multi,Universal,U,12.89,21.53
+45,BK-T582-M-W,"Touring Bike - White, M",Touring Bike Model 3,High quality touring bike designed for performance and durability.,White,M,M,1395.16,1995.6
+46,SO-B169-42-B,"Socks - Black, 42",Socks Model 3,High quality socks designed for performance and durability.,Black,42,W,8.26,13.84
+47,JE-M384-M-W,"Jersey - White, M",Jersey Model 3,High quality jersey designed for performance and durability.,White,M,U,21.75,33.51
+48,WB-A177-44-B,"Water Bottle - Blue, 44",Water Bottle Model 5,High quality water bottle designed for performance and durability.,Blue,44,U,1.47,2.34
+49,JE-M377-38-Y,"Jersey - Yellow, 38",Jersey Model 3,High quality jersey designed for performance and durability.,Yellow,38,W,40.2,68.46
+50,WB-A718-38-R,"Water Bottle - Red, 38",Water Bottle Model 3,High quality water bottle designed for performance and durability.,Red,38,U,5.75,9.41

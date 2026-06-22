@@ -1,0 +1,51 @@
+CustomerKey,FirstName,LastName,BirthDate,MaritalStatus,Gender,EmailAddress,AnnualIncome,TotalChildren,Education,Occupation,HouseOwnerFlag
+10001,David,Rodriguez,1987-03-24,M,F,user10001@example.com,133724,4,Partial College,Clerical,1
+10002,Jane,Jones,1996-04-24,M,M,user10002@example.com,120573,1,Bachelors,Skilled Manual,0
+10003,Michael,Martinez,1994-09-02,S,F,user10003@example.com,78743,2,Bachelors,Skilled Manual,1
+10004,Emily,Rodriguez,1971-07-26,S,F,user10004@example.com,96797,5,Partial High School,Clerical,0
+10005,Laura,Jones,1951-01-22,M,M,user10005@example.com,84862,2,Partial High School,Management,1
+10006,Michael,Davis,1991-12-13,S,M,user10006@example.com,81143,3,Partial High School,Management,0
+10007,Robert,Garcia,1992-03-06,M,M,user10007@example.com,80536,5,Bachelors,Professional,1
+10008,Linda,Smith,1999-03-21,S,F,user10008@example.com,115115,5,Partial High School,Management,1
+10009,David,Martinez,1989-03-04,S,M,user10009@example.com,64034,1,Bachelors,Management,0
+10010,Jane,Smith,1997-11-22,S,F,user10010@example.com,62011,0,Bachelors,Professional,0
+10011,John,Davis,1956-09-05,S,F,user10011@example.com,76377,3,Bachelors,Professional,1
+10012,Jane,Williams,1998-05-12,M,F,user10012@example.com,139966,0,Graduate Degree,Management,1
+10013,David,Williams,1996-02-24,M,M,user10013@example.com,101636,0,Graduate Degree,Skilled Manual,0
+10014,David,Brown,1998-12-18,S,F,user10014@example.com,119417,0,Bachelors,Management,0
+10015,Laura,Miller,2004-12-15,S,M,user10015@example.com,66555,4,High School,Skilled Manual,0
+10016,John,Martinez,1966-04-25,M,F,user10016@example.com,73590,4,Partial College,Management,0
+10017,Emily,Garcia,1977-01-18,M,F,user10017@example.com,80631,4,Partial College,Manual,1
+10018,John,Brown,1994-01-02,M,M,user10018@example.com,128539,1,High School,Management,0
+10019,David,Smith,1981-07-07,M,F,user10019@example.com,75510,2,Partial High School,Manual,0
+10020,Linda,Martinez,1964-09-23,S,M,user10020@example.com,41286,1,Bachelors,Professional,1
+10021,David,Johnson,1963-05-07,S,F,user10021@example.com,139556,4,Graduate Degree,Clerical,0
+10022,Laura,Johnson,2004-07-03,M,F,user10022@example.com,117135,1,High School,Skilled Manual,1
+10023,Robert,Rodriguez,1957-01-06,S,M,user10023@example.com,105738,4,Bachelors,Professional,0
+10024,Chris,Martinez,2000-06-12,M,F,user10024@example.com,103192,0,Graduate Degree,Manual,0
+10025,Jane,Johnson,1979-01-11,S,M,user10025@example.com,82658,3,Bachelors,Manual,0
+10026,Linda,Williams,1979-10-27,S,M,user10026@example.com,90918,3,Partial High School,Professional,0
+10027,John,Williams,1973-05-23,M,F,user10027@example.com,62283,3,Graduate Degree,Professional,0
+10028,Laura,Johnson,1998-03-17,M,M,user10028@example.com,96689,5,Partial College,Professional,0
+10029,David,Miller,1967-11-24,M,M,user10029@example.com,75005,2,Graduate Degree,Management,1
+10030,Emily,Miller,1957-10-02,M,M,user10030@example.com,91808,5,Graduate Degree,Professional,1
+10031,Chris,Jones,1993-05-27,M,M,user10031@example.com,127955,4,Partial College,Skilled Manual,0
+10032,Sarah,Garcia,1951-09-02,S,F,user10032@example.com,132193,0,High School,Manual,1
+10033,David,Davis,1976-08-21,S,F,user10033@example.com,74820,0,High School,Management,1
+10034,Linda,Martinez,1952-09-03,S,M,user10034@example.com,40427,2,Graduate Degree,Skilled Manual,1
+10035,Michael,Jones,1980-08-25,S,M,user10035@example.com,143183,3,Bachelors,Manual,1
+10036,John,Johnson,1963-10-24,S,F,user10036@example.com,52771,2,Partial High School,Professional,0
+10037,Sarah,Johnson,2005-05-17,M,F,user10037@example.com,122238,3,Graduate Degree,Management,1
+10038,Jane,Smith,1982-02-13,M,F,user10038@example.com,147530,2,High School,Manual,1
+10039,Jane,Williams,1957-03-02,S,F,user10039@example.com,100964,1,Partial College,Skilled Manual,1
+10040,Sarah,Rodriguez,1997-10-13,M,F,user10040@example.com,128586,4,Partial College,Professional,1
+10041,Linda,Williams,1986-09-18,M,M,user10041@example.com,69883,0,Partial College,Clerical,0
+10042,Chris,Martinez,1997-11-01,S,F,user10042@example.com,90037,5,Bachelors,Manual,1
+10043,Linda,Rodriguez,1999-08-15,S,F,user10043@example.com,110315,5,Graduate Degree,Skilled Manual,0
+10044,Linda,Smith,1968-08-25,M,F,user10044@example.com,26203,1,High School,Skilled Manual,1
+10045,Sarah,Johnson,1988-05-28,M,F,user10045@example.com,109546,0,Bachelors,Clerical,1
+10046,John,Martinez,1994-03-26,S,F,user10046@example.com,146071,3,Partial High School,Skilled Manual,1
+10047,Michael,Brown,1965-02-26,S,F,user10047@example.com,99748,1,Partial High School,Clerical,1
+10048,Laura,Jones,1995-06-13,S,F,user10048@example.com,103434,4,Graduate Degree,Professional,0
+10049,Michael,Johnson,1957-01-14,M,F,user10049@example.com,48730,3,Bachelors,Skilled Manual,1
+10050,Chris,Smith,1966-10-23,S,M,user10050@example.com,134640,2,Partial College,Clerical,0
